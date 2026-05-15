@@ -1,0 +1,129 @@
+:root{
+    --cor1: #dbeafe;
+    --cor2: white;
+    --cor3: #4a6cff;
+    --cor4: #4CAF50;
+    --cor5: orange;
+    --cor6: #c7d2fe;
+}
+
+body{
+    background: var(--cor1);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.jogo{
+    background: var(--cor2);
+    width: 420px;
+
+    margin: auto;
+    margin-top: 40px;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    animation: aparecer 1s;
+}
+
+h1{
+    color: var(--cor3);
+}
+
+.cartas{
+
+    background: var(--cor6);
+
+    padding: 10px;
+
+    border-radius: 10px;
+
+    margin-top: 20px;
+
+    display: grid;
+
+    grid-template-columns: repeat(4,80px);
+
+    gap: 10px;
+
+    justify-content: center;
+}
+
+.carta{
+
+    width: 80px;
+    height: 80px;
+
+    background: var(--cor3);
+
+    color: white;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.carta:hover{
+    transform: scale(1.1);
+}
+
+.carta:focus{
+    border: 2px solid black;
+}
+
+.aberta{
+    background: var(--cor5);
+}
+
+.certa{
+    background: var(--cor4);
+}
+
+button{
+
+    margin-top: 20px;
+
+    padding: 10px;
+
+    border: none;
+
+    background: var(--cor3);
+
+    color: white;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+button:focus{
+    background: black;
+}
+
+@keyframes aparecer{
+
+from{
+    opacity: 0;
+}
+
+to{
+    opacity: 1;
+}
+
+}
